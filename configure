@@ -701,7 +701,6 @@ case $host_os in
         ;;
     *linux*)
         SYS="LINUX"
-        define HAVE_MALLOC_H
         libm="-lm"
         ;;
     gnu*)
